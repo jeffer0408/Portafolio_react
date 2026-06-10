@@ -1,0 +1,92 @@
+.formulario-contacto {
+  max-width: 650px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(20, 20, 35, 0.9);
+  border: 1px solid rgba(128, 0, 255, 0.3);
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+}
+
+.selector-contacto {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.selector-contacto button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  background: #222;
+  color: white;
+}
+
+.selector-contacto button:hover {
+  transform: translateY(-3px);
+}
+
+.selector-contacto button.activo {
+  background: #8b5cf6;
+  color: white;
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.8);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: white;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: #111827;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+.btn-enviar {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 10px;
+  background: #8b5cf6;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-enviar:hover {
+  background: #7c3aed;
+  transform: translateY(-2px);
+}
